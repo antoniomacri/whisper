@@ -35,7 +35,7 @@ jobs:
         with:
           images: ghcr.io/antoniomacri/whisper-${{ matrix.model }}
           tags: |
-            type=raw,value=${{ github.ref_name }}-${{ matrix.model }}
+            type=raw,value=${{ github.ref_name }}
           labels: |
             org.opencontainers.image.description=Whisper server model ${{ matrix.model }}
 
